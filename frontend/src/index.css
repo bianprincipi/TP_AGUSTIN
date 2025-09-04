@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { @apply bg-slate-50 text-slate-900 m-0 font-sans; font-family: Inter, system-ui, sans-serif; }
+
+@layer components {
+  .container-page { @apply w-full max-w-none my-8 px-4 md:px-6 lg:px-8; }
+  .card { @apply bg-white rounded-2xl shadow p-6; }
+  .btn { @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium border border-slate-300 bg-white shadow-sm hover:bg-slate-50; }
+  .btn-primary { @apply bg-indigo-600 text-white border-transparent hover:bg-indigo-700; }
+  .btn-danger { @apply bg-rose-600 text-white border-transparent hover:bg-rose-700; }
+  .input { @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500; }
+  .label { @apply text-sm font-medium text-slate-700; }
+  .navlink { @apply text-slate-600 hover:text-slate-900 px-3 py-2 rounded-md text-sm font-medium; }
+  .table { @apply w-full border border-slate-200 bg-white rounded-xl overflow-hidden; }
+  .table thead th { @apply bg-slate-100 text-left text-xs font-semibold uppercase tracking-wide p-3 border-b border-slate-200; }
+  .table tbody td { @apply p-3 border-b border-slate-100 text-sm; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium px-2 py-0.5; }
+  .page-outer { @apply bg-slate-100 min-h-screen; }
+  .surface { @apply bg-white rounded-3xl shadow ring-1 ring-black/5 w-full p-4 md:p-6 lg:p-8; }
+  .thumb { @apply bg-white border border-slate-200 rounded-xl mb-3 aspect-[16/10] overflow-hidden; }
+  .thumb-img { @apply w-full h-full object-contain p-4; }
+}
