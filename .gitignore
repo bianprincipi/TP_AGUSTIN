@@ -1,19 +1,17 @@
+# Base
+.DS_Store
+.env
+*.log
+
 # Node
 node_modules/
-npm-debug.log*
-pnpm-lock.yaml
-yarn.lock
-# Vite/React
-frontend/dist/
-frontend/.vite/
-frontend/node_modules/
-# Backend
-backend/node_modules/
-# Environment
-*.env
-*.env.* 
-# Sistema/IDE
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+**/node_modules/
+
+# Build
+dist/
+build/
+.vite/
+*.cache
+
+# Sequelize
+backend/db/*.sqlite
